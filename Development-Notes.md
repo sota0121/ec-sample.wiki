@@ -17,3 +17,12 @@ See this awesome article:
 ## How to use `react-hook-form` that is Form operating and validating tool
 
 [react-hook-formの使い方まとめ | Qiita](https://qiita.com/NozomuTsuruta/items/60d15d97eeef71993f06)
+
+## Frontend App Architecture
+
+- [2020年に立ち上げたWebフロントエンド構成の振り返り | Zenn](https://zenn.dev/yoshiko/articles/32371c83e68cbe)
+- [SPA Componentの推しディレクトリ構成について語る | Zenn](https://zenn.dev/yoshiko/articles/99f8047555f700)
+- [「3種類」で管理するReactのState戦略 | Zenn](https://zenn.dev/yoshiko/articles/607ec0c9b0408d)
+- [フロントエンドアーキテクチャの話: Resource Setの紹介 | Zenn](https://zenn.dev/yoshiko/articles/91a3dd575f99a2)
+
+
