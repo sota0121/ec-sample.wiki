@@ -12,6 +12,9 @@ See [this awesome article](https://zenn.dev/hungry_goat/articles/b7ea123eeaaa44)
 
 [Get started with Storybook and Next.js | Storybook](https://storybook.js.org/blog/get-started-with-storybook-and-next-js/)
 
+troubleshooting;
+- https://github.com/storybookjs/storybook/issues/15336
+
 ## Firebase / TypeScript / Nextjs Building environment
 
 See this awesome article:
