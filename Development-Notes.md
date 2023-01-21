@@ -8,6 +8,10 @@ See [official example code](https://github.com/mui/material-ui/tree/master/examp
 
 See [this awesome article](https://zenn.dev/hungry_goat/articles/b7ea123eeaaa44).
 
+## How should we get started to use Storybook with Nextjs ?
+
+[Get started with Storybook and Next.js | Storybook](https://storybook.js.org/blog/get-started-with-storybook-and-next-js/)
+
 ## Firebase / TypeScript / Nextjs Building environment
 
 See this awesome article:
